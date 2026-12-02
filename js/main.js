@@ -86,6 +86,8 @@
 //         console.log(num1 + " - " + num2 + " = " + (num1 - num2))
 //     } else if (operator == "*") {
 //         console.log(num1 + " * " + num2 + " = " + (num1 * num2))
+//     } else if (num2 === 0) {
+//         console.log("Cannot divide by zero!")
 //     } else {
 //         console.log(num1 + " / " + num2 + " = " + (num1 / num2))
 //     }
@@ -122,7 +124,7 @@
 
 // var input = 5;
 // var factorial=1;
-// for (i = input; i >= 1; i--) {
+// for (var i = input; i >= 1; i--) {
 //     factorial *= i;
 // }
 // console.log(factorial)
@@ -179,7 +181,7 @@
 // var num1 = Number(window.prompt("what is your First number?"));
 // var num2 = Number(window.prompt("what is your Second number?"));
 // var num3 = Number(window.prompt("what is your third number?"));
-// if (isNaN(num1) || isNaN(num2)) {
+// if (isNaN(num1) || isNaN(num2) || isNaN(num3)) {
 //     console.log("enter a valid numbers!!")
 // } else {
 //     if (num1 > num2) {
@@ -284,6 +286,8 @@
 //         currentBalance = Number(window.prompt("what is your Current Balance?"));
 //         newBalance = currentBalance + amount;
 //         console.log("Deposited $" + amount + ". New balance: $" + newBalance);
+//     } else {
+//        console.log("enter a valid operation!!")
 //     }
 // }
 
