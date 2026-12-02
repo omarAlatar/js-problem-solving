@@ -345,6 +345,6 @@
 // var sum = 0;
 // for (var i = 1; i <= inputLength; i++) {
 //     sum += num1 % 10
-//     num1 = Math.floor(num / 10);
+//     num1 = Math.floor(num1 / 10);
 // }
 // console.log(sum);
